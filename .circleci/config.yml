@@ -2,7 +2,7 @@ work_directory: &work_directory
   working_directory: ~/jul-jsonformatter
 
 resource_class: &resource_class
-  resource_class: small
+  resource_class: medium
 
 release_filter: &release_filter
   filters:
@@ -85,7 +85,7 @@ workflows:
             - docker-credentials
             - sonatype-credentials
             - sonar-credentials
-          command_args: 'build publishToSonatype coveralls sonar -Dsnapshot=true -Dsonar.token=$SONAR_TOKEN -x test'
+          command_args: 'build publishToSonatype sonar -Dsnapshot=true -Dsonar.token=$SONAR_TOKEN -x test'
           requires:
             - notify
 
@@ -118,7 +118,7 @@ workflows:
           context:
             - docker-credentials
             - sonar-credentials
-          command_args: 'check coveralls sonar -Dsonar.token=$SONAR_TOKEN -x test'
+          command_args: 'check sonar -Dsonar.token=$SONAR_TOKEN -x test'
           <<: *pr_filter
           requires:
             - changelog_updater
