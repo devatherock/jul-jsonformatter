@@ -9,16 +9,20 @@ tasks.withType(Test) {
 /** Jacoco report task for custom test tasks **/
 task combinedJacocoReport(type: JacocoReport) {
     dependsOn tasks.withType(Test)
+    dependsOn ':spotlessGroovyGradle'
+    dependsOn ':spotlessJava'
+    dependsOn ':javadoc'
+    dependsOn ':processTestResources'
     sourceSets sourceSets.main
     executionData fileTree(project.rootDir.absolutePath).include("**/build/jacoco/*.exec")
     finalizedBy(jacocoTestCoverageVerification)
 
     reports {
-        xml.enabled true
-        csv.enabled false
-        html.enabled true
-        xml.destination file("${buildDir}/reports/jacoco/test/jacocoTestReport.xml") // Required for coveralls and sonar
-        html.destination file("${buildDir}/reports/jacoco")
+        xml.required = true
+        csv.required = false
+        html.required = true
+        xml.outputLocation = file("${buildDir}/reports/jacoco/test/jacocoTestReport.xml") // Required for coveralls and sonar
+        html.outputLocation = file("${buildDir}/reports/jacoco")
     }
 }
 
@@ -101,6 +105,10 @@ jacocoTestCoverageVerification {
         }
     }
 }
+jacocoTestCoverageVerification.dependsOn ':spotlessGroovyGradle'
+jacocoTestCoverageVerification.dependsOn ':spotlessJava'
+jacocoTestCoverageVerification.dependsOn ':javadoc'
+jacocoTestCoverageVerification.dependsOn ':processTestResources'
 
 /** SonarQube config **/
 sonarqube {
