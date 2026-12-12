@@ -19,6 +19,7 @@
 - fix(deps): update dependency org.junit.vintage:junit-vintage-engine to v5.13.4
 - chore(deps): update plugin com.diffplug.spotless to v7.2.1
 - chore(deps): update gradle to v9
+- chore(deps): update cimg/openjdk docker tag to v17.0.21
 
 ### Removed
 - Dependency check plugin
