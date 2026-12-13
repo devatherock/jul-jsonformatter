@@ -24,6 +24,7 @@
 - chore(deps): update plugin org.sonarqube to v6.3.1.5724
 - chore(deps): update cimg/openjdk docker tag to v25
 - chore(deps): update plugin com.diffplug.spotless to v8
+- chore(deps): update plugin org.sonarqube to v7
 
 ### Removed
 - Dependency check plugin
