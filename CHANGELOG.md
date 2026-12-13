@@ -21,6 +21,7 @@
 - chore(deps): update gradle to v9
 - chore(deps): update cimg/openjdk docker tag to v17.0.21
 - chore(deps): update gradle to v9.9.4
+- chore(deps): update plugin org.sonarqube to v6.3.1.5724
 
 ### Removed
 - Dependency check plugin
