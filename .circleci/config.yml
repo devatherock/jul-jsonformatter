@@ -22,7 +22,7 @@ orbs:
 executors:
   jdk-executor:
     docker:
-      - image: cimg/openjdk:17.0.21
+      - image: cimg/openjdk:25.0.5
         auth:
           username: $DOCKER_USERNAME
           password: $DOCKER_PASSWORD
