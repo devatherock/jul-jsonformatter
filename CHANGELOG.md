@@ -27,6 +27,7 @@
 - chore(deps): update plugin org.sonarqube to v7
 - fix(deps): update dependency com.fasterxml.jackson.core:jackson-databind to v2.23.1
 - fix(deps): update dependency com.google.code.gson:gson to v2.15.0
+- fix(deps): update dependency org.junit.vintage:junit-vintage-engine to v5.14.5
 
 ### Removed
 - Dependency check plugin
