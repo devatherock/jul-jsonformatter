@@ -19,7 +19,7 @@ repositories {
 
 ext {
     jsonSimpleVersion = '1.1.1'
-    gsonVersion = '2.13.1'
+    gsonVersion = '2.15.0'
     jacksonVersion = '2.23.1'
 
     // Properties for publishing

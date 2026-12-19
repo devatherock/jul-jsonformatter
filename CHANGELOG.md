@@ -26,6 +26,7 @@
 - chore(deps): update plugin com.diffplug.spotless to v8
 - chore(deps): update plugin org.sonarqube to v7
 - fix(deps): update dependency com.fasterxml.jackson.core:jackson-databind to v2.23.1
+- fix(deps): update dependency com.google.code.gson:gson to v2.15.0
 
 ### Removed
 - Dependency check plugin
